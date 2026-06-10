@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+
+# Model weights
+*.pt
+*.pth
+*.bin
+clip_cache/
+
+# Generated files
+video_frames/
+nef_thumbnails/
+*_metadata.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Media files (don't commit large files)
+*.mov
+*.mp4
+*.MXF
+*.mxf
+*.NEF
+*.nef
+*.R3D
+*.r3d
+*.braw
+*.CR2
+*.CR3
+*.ARW
+*.jpg
+*.jpeg
+*.png
